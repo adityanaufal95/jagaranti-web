@@ -504,7 +504,17 @@ details.sd,details.sd:last-of-type,details.sd:first-of-type{margin-top:16px;bord
 #layanan .faqgrid{display:block}
 #layanan .stk{display:contents}
 #layanan .stk h2{margin:0 0 28px}
-#layanan .stk .now{display:block;position:sticky;top:65px;z-index:5;margin:0 -20px 4px;padding:9px 20px;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
 }
 .cta-band{background:radial-gradient(700px 300px at 90% 0%,rgba(57,126,116,.45),transparent 60%),linear-gradient(180deg,#202426 0%,#14181a 100%);padding-bottom:88px}
 footer{border-top:0}
+
+/* v21m: HP = pil kecil melayang (fixed, tinggi tetap, ga geser konten), muncul/hilang halus, nama layanan cross-fade */
+.svcbar{display:none}
+@media(max-width:900px){
+.svcbar{display:block;position:fixed;left:20px;top:78px;z-index:9;height:30px;min-width:150px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid #cfe0dc;box-shadow:0 4px 16px rgba(20,24,26,.08);opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .25s ease,transform .25s ease;will-change:opacity,transform}
+.svcbar.on{opacity:1;transform:none}
+.svcbar span{position:absolute;left:14px;right:14px;top:0;line-height:28px;white-space:nowrap;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);opacity:0;transition:opacity .25s ease}
+.svcbar span.cur{opacity:1}
+.svcbar i{display:block;visibility:hidden;height:28px;line-height:28px;font-style:normal;white-space:nowrap;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+}
+@media(prefers-reduced-motion:reduce){.svcbar,.svcbar span{transition:none}}
