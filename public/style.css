@@ -672,3 +672,5 @@ a.qo{text-decoration:none}
 .qrow #qnext:not([disabled]):hover svg{transform:translateX(3px)}
 .qrow #qnext[disabled]{opacity:1;background:#e6ebea;color:#8a9694;box-shadow:none;cursor:not-allowed}
 @media(max-width:560px){.qrow:has(#qnext:not([hidden])){position:sticky;bottom:0;z-index:5;margin:20px -2px 0;padding:12px 2px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg-alt) 65%,transparent)}.qrow #qnext{flex:1 1 auto;width:100%}}
+
+.rs-note{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:var(--muted)}
