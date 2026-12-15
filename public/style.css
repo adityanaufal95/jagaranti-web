@@ -391,3 +391,12 @@ section{padding:60px 0}
 .whylist .why:hover{transform:none;box-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){.js-rv .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* v21b: strip keunggulan HP = grid 2x2 padat */
+@media(max-width:760px){
+.dark-hero .trust{margin-top:24px;padding-bottom:32px}
+.dark-hero .trust .tg{grid-template-columns:1fr 1fr;gap:10px;border-top:0;padding-top:0}
+.dark-hero .trust div.t{flex-direction:column;align-items:flex-start;gap:10px;padding:14px!important;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)!important}
+.dark-hero .trust div.t span{font-size:13.5px;line-height:1.4}
+.ti{flex:0 0 32px;width:32px;height:32px}
+}
