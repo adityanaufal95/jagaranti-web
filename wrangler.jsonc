@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "jagaranti-web",
   "compatibility_date": "2025-01-01",
+  "previews": {},
   "assets": {
     "directory": "./public"
   }
