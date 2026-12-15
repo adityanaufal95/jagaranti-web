@@ -428,3 +428,20 @@ section{padding:60px 0}
 .dark-hero .trust div.t span{font-size:13.5px}
 .whylist .why{padding:20px 0}
 }
+
+/* v21d: pemisah strip = garis putus-putus bentuk "+", tanpa garis atas */
+.dark-hero .trust .tg{border-top:0!important;position:relative;padding:0;gap:0}
+.dark-hero .trust div.t,.dark-hero .trust div.t+div.t,.dark-hero .trust div.t:nth-child(even),.dark-hero .trust div.t:nth-child(n+3){border:0!important}
+.dark-hero .trust div.t{position:relative;padding:20px 20px!important}
+.dark-hero .trust div.t:first-child{padding-left:0!important}
+.dark-hero .trust div.t+div.t::before{content:"";position:absolute;left:0;top:50%;height:36px;transform:translateY(-50%);border-left:1px solid rgba(255,255,255,.22)}
+.dark-hero .trust .tg::before,.dark-hero .trust .tg::after{content:none}
+@media(max-width:760px){
+.dark-hero .trust div.t+div.t::before{content:none}
+.dark-hero .trust .tg{grid-template-columns:1fr 1fr}
+.dark-hero .trust div.t{padding:20px 12px 20px 0!important;gap:8px}
+.dark-hero .trust div.t:nth-child(even){padding-left:22px!important}
+.dark-hero .trust .tg::before,.dark-hero .trust .tg::after{content:"";position:absolute;pointer-events:none}
+.dark-hero .trust .tg::before{left:50%;top:6px;bottom:6px;width:1px;background:linear-gradient(to bottom,rgba(255,255,255,.24) 0,rgba(255,255,255,.24) calc(50% - 14px),transparent calc(50% - 14px),transparent calc(50% + 14px),rgba(255,255,255,.24) calc(50% + 14px),rgba(255,255,255,.24) 100%)}
+.dark-hero .trust .tg::after{top:50%;left:0;right:0;height:1px;background:linear-gradient(to right,rgba(255,255,255,.24) 0,rgba(255,255,255,.24) calc(50% - 14px),transparent calc(50% - 14px),transparent calc(50% + 14px),rgba(255,255,255,.24) calc(50% + 14px),rgba(255,255,255,.24) 100%)}
+}
