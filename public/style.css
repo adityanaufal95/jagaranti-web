@@ -445,3 +445,21 @@ section{padding:60px 0}
 .dark-hero .trust .tg::before{left:50%;top:6px;bottom:6px;width:1px;background:linear-gradient(to bottom,rgba(255,255,255,.24) 0,rgba(255,255,255,.24) calc(50% - 14px),transparent calc(50% - 14px),transparent calc(50% + 14px),rgba(255,255,255,.24) calc(50% + 14px),rgba(255,255,255,.24) 100%)}
 .dark-hero .trust .tg::after{top:50%;left:0;right:0;height:1px;background:linear-gradient(to right,rgba(255,255,255,.24) 0,rgba(255,255,255,.24) calc(50% - 14px),transparent calc(50% - 14px),transparent calc(50% + 14px),rgba(255,255,255,.24) calc(50% + 14px),rgba(255,255,255,.24) 100%)}
 }
+
+/* v21e: ornamen halus antar section */
+#layanan,#cara,#kenapa,#faq{position:relative;overflow:hidden}
+#layanan>.wrap,#cara>.wrap,#kenapa>.wrap,#faq>.wrap{position:relative;z-index:1}
+#layanan::before,#cara::before,#kenapa::before,#faq::before{content:"";position:absolute;pointer-events:none;z-index:0}
+/* titik-titik memudar */
+#layanan::before{right:-40px;top:-30px;width:420px;height:320px;background-image:radial-gradient(rgba(57,126,116,.28) 1.2px,transparent 1.6px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at 100% 0,#000 0,transparent 70%);mask-image:radial-gradient(ellipse at 100% 0,#000 0,transparent 70%)}
+/* glow teal halus */
+#cara::before{left:-180px;bottom:-220px;width:560px;height:460px;background:radial-gradient(closest-side,rgba(57,126,116,.10),transparent)}
+#kenapa::before{right:-120px;bottom:-60px;width:520px;height:420px;background:radial-gradient(closest-side,rgba(57,126,116,.12),transparent)}
+#faq::before{left:-30px;bottom:-20px;width:380px;height:300px;background-image:radial-gradient(rgba(57,126,116,.24) 1.2px,transparent 1.6px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at 0 100%,#000 0,transparent 70%);mask-image:radial-gradient(ellipse at 0 100%,#000 0,transparent 70%)}
+/* garis hias tipis + titik teal di batas section */
+#cara::after,#kenapa::after,#faq::after{content:"";position:absolute;left:50%;top:0;width:min(520px,70%);height:1px;transform:translateX(-50%);background:linear-gradient(to right,transparent,rgba(57,126,116,.35),transparent);pointer-events:none}
+@media(max-width:760px){
+#layanan::before{width:260px;height:200px;right:-60px}
+#faq::before{width:240px;height:200px}
+#cara::before,#kenapa::before{width:340px;height:300px}
+}
