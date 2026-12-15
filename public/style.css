@@ -539,21 +539,32 @@ footer .fcol a{display:flex;align-items:center;min-height:44px;width:100%;overfl
 footer .fbottom{margin-top:24px;padding:20px 20px 104px;line-height:1.6}
 }
 
-/* v22: pilih masalah -> WhatsApp terisi (garis tipis, tanpa kartu) */
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* v22: kuis pendek terpandu -> WhatsApp terisi (garis tipis, tanpa kartu) */
 .pmhint{margin:18px 0 0;max-width:34ch;color:var(--muted);font-size:15.5px;line-height:1.65}
-.pmlist{border:0;margin:0;padding:0;border-top:1px solid var(--line)}
-.pm{display:flex;align-items:center;gap:16px;min-height:60px;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .15s}
-.pm input{position:absolute;opacity:0;pointer-events:none}
-.pm .pmt{position:relative;padding-left:34px;font-size:16.5px;font-weight:500;color:var(--ink);line-height:1.4;transition:color .15s}
-.pm .pmt::before{content:"";position:absolute;left:0;top:50%;margin-top:-10px;width:20px;height:20px;border-radius:50%;border:1.5px solid #b7c4c0;box-sizing:border-box;transition:border-color .15s,background .15s,box-shadow .15s}
-.pm:hover .pmt::before{border-color:var(--teal)}
-.pm input:checked+.pmt{color:var(--teal-dark);font-weight:700}
-.pm input:checked+.pmt::before{border-color:var(--teal);background:var(--teal);box-shadow:inset 0 0 0 4px #fff}
-.pm input:focus-visible+.pmt::before{outline:2px solid var(--teal);outline-offset:3px}
+.qprog{display:flex;gap:6px}
+.qprog i{flex:1;height:2px;background:var(--line);transition:background .3s}
+.qprog i.on{background:var(--teal)}
+.qmeta{display:flex;justify-content:space-between;align-items:center;min-height:44px;margin-bottom:6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+.qs h3{margin:6px 0 22px;font-size:30px;line-height:1.15;letter-spacing:-.02em;font-weight:700;color:var(--ink);outline:0}
+.qopts{border-top:1px solid var(--line)}
+.qo{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:68px;padding:16px 4px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:20px;font-weight:600;letter-spacing:-.01em;color:var(--ink);text-align:left;cursor:pointer;transition:color .15s,padding .2s}
+.qo i{flex:0 0 auto;width:10px;height:10px;border-right:2px solid #9bb3ad;border-top:2px solid #9bb3ad;transform:rotate(45deg);transition:border-color .15s,transform .2s}
+.qo:hover,.qo:focus-visible{color:var(--teal-dark);padding-left:10px}
+.qo:hover i,.qo:focus-visible i{border-color:var(--teal);transform:rotate(45deg) translate(3px,-3px)}
+.qo:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.qsum{margin:-6px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:18px;font-weight:600;line-height:1.5;color:var(--teal-dark)}
 .pmgo{margin-top:28px}
+.qfoot{display:flex;gap:20px;align-items:center;min-height:44px;margin-top:18px}
+.qlink{padding:0;border:0;background:none;font:inherit;font-size:14.5px;font-weight:600;color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b7d3cd;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+.qmeta .qlink{font-size:13px;text-transform:none;letter-spacing:0}
+.qlink:hover{text-decoration-color:var(--teal)}
+.qin{animation:qin .26s ease both}
+@keyframes qin{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.qin{animation:none}.qo,.qo i,.qprog i{transition:none}}
 .areacheck{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 .areacheck label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
 .areacheck select{width:100%;min-height:48px;padding:0 14px;border:1px solid #b7d3cd;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
 .areacheck p{margin:10px 0 0;color:var(--muted);font-size:15px}
 @media(max-width:900px){.pmgo .btn{width:100%}}
+@media(max-width:560px){.qs h3{font-size:26px}.qo{font-size:18px;min-height:64px}}
+.qlink[hidden],.qs[hidden],.areacheck[hidden]{display:none!important}
