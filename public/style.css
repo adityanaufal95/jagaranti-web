@@ -482,10 +482,19 @@ details.sd,details.sd:last-of-type,details.sd:first-of-type{margin-top:16px;bord
 .faqgrid>h2,.stk h2{position:static;margin:0}
 .faqgrid>h2,.stk{position:sticky;top:132px;align-self:start;padding-right:56px}
 .faqgrid h2{font-size:46px;line-height:1.08;letter-spacing:-.03em;font-weight:700}
-.faqgrid>:last-child{border-left:1px solid var(--line);padding-left:56px}
+.faqgrid>:last-child{padding-left:40px}
 .faqgrid .whylist{border-top:0}
 .faqgrid .why p,.faqgrid details p{font-size:14.5px}
 .stk .now{display:block;margin:28px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
 .stk .now span{display:inline-block;transition:opacity .14s,transform .14s}
 .stk .now span.chg{opacity:0;transform:translateY(4px)}
 }
+
+/* v21k: detail layanan = lembar spesifikasi (label kiri, rincian kanan, garis tipis), panel diwarnai tipis biar beda dari baris layanan */
+.sdb{margin-top:18px;padding:0 24px;border:0;border-top:2px solid var(--ink);background:#f3f7f6}
+.sdb .sg{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:20px 0;border-top:1px solid #dbe5e2}
+.sdb .sg:first-child{border-top:0}
+.sdb h4{margin:2px 0 0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+.sdb ul{gap:10px}
+.sdb li{font-size:14.5px;line-height:1.6}
+@media(max-width:640px){.sdb{padding:0 18px}.sdb .sg{grid-template-columns:1fr;gap:8px;padding:18px 0}.sdb h4{margin:0}}
