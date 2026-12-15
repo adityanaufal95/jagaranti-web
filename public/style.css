@@ -337,3 +337,57 @@ section{padding:88px 0}
 footer .fcol{display:flex;flex-direction:column;gap:10px}
 @media(max-width:900px){.dark-hero .trust .tg{grid-template-columns:1fr 1fr;gap:22px}.g6>.s6:nth-child(4),.g6>.why:nth-child(4),.g6>.s6:nth-child(5),.g6>.why:nth-child(5){grid-column:span 1}.g6>.s6:nth-child(5),.g6>.why:nth-child(5){grid-column:span 2}.faqgrid,.ctagrid{grid-template-columns:1fr;gap:28px}.faqgrid h2{position:static}section{padding:72px 0}}
 @media(max-width:760px){.g6>*{grid-column:span 1!important}.dark-hero .trust .tg{grid-template-columns:1fr}.dark-hero .art svg{-webkit-mask-image:radial-gradient(ellipse 80% 76% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 80% 76% at 50% 50%,#000 62%,transparent 100%)}section{padding:56px 0}}
+
+/* ---- v21: poles UI/UX ---- */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--ink);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;transition:top .15s}
+.skip:focus{top:12px}
+/* nav aktif */
+header nav:not(.mnav) a{border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+header nav:not(.mnav) a[aria-current=true]{color:#fff;border-bottom-color:rgba(255,255,255,.85)}
+/* kartu layanan: hover halus */
+.whylist .why{transition:transform .2s,border-color .2s,box-shadow .2s}
+.whylist .why:hover{transform:translateY(-2px);border-color:#b9d3cd;box-shadow:0 12px 28px rgba(32,36,38,.07)}
+/* detail layanan (Kelistrikan) */
+.sd{border:0!important;padding:0!important;margin-top:14px}
+.sd summary{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;background:var(--teal-soft);color:var(--teal-dark);font-size:14px;font-weight:700;cursor:pointer;transition:background .15s}
+.sd summary:hover{background:#d7e8e3}
+.sd summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s;font-size:0}
+.sd[open] summary::after{content:"";transform:rotate(-135deg) translateY(-2px)}
+.sd[open] summary{margin-bottom:6px}
+.sdb{padding-top:12px;border-top:1px solid var(--line);margin-top:10px}
+.sdb h4{margin:18px 0 8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+.sdb h4:first-child{margin-top:4px}
+.sdb ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.sdb li{position:relative;padding-left:18px;font-size:14.5px;line-height:1.6;color:var(--muted)}
+.sdb li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.sdb li b{color:var(--ink);font-weight:600}
+/* FAQ */
+details summary{transition:color .15s}details summary:hover{color:var(--teal-dark)}
+#faq details summary::after{transition:transform .2s}
+/* CTA */
+.btn-wa{min-height:56px;padding:0 32px;font-size:17px}
+.btn-wa:hover{transform:translateY(-1px)}
+.cta-sub a{text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px}
+/* FAB menyingkir saat CTA terlihat */
+.wa-fab{transition:transform .2s,opacity .2s}
+.wa-fab.hide{opacity:0;pointer-events:none;transform:translateY(12px)}
+/* reveal saat scroll */
+.js-rv .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js-rv .rv.in{opacity:1;transform:none}
+.js-rv .whylist .why.rv.in:hover{transform:translateY(-2px)}
+/* hero: bernapas lebih baik */
+.dark-hero .hero-text{padding-bottom:8px}
+.dark-hero h1{text-wrap:balance}
+h2{text-wrap:balance}
+.whylist .svc p,.whylist .why p{max-width:62ch}
+/* HP */
+@media(max-width:760px){
+.dark-hero .trust .tg{gap:0;border-top:1px solid rgba(255,255,255,.12);padding-top:8px}
+.dark-hero .trust div.t{padding:11px 0!important}
+.dark-hero .trust div.t span{font-size:14.5px}
+.btn-wa{width:100%}
+.sd summary{width:100%;justify-content:space-between}
+section{padding:60px 0}
+.whylist .why:hover{transform:none;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){.js-rv .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
