@@ -498,3 +498,13 @@ details.sd,details.sd:last-of-type,details.sd:first-of-type{margin-top:16px;bord
 .sdb ul{gap:10px}
 .sdb li{font-size:14.5px;line-height:1.6}
 @media(max-width:640px){.sdb{padding:0 18px}.sdb .sg{grid-template-columns:1fr;gap:8px;padding:18px 0}.sdb h4{margin:0}}
+
+/* v21l: HP = keterangan layanan aktif jadi bar tipis nempel di bawah header; CTA penutup menyatu ke footer */
+@media(max-width:900px){
+#layanan .faqgrid{display:block}
+#layanan .stk{display:contents}
+#layanan .stk h2{margin:0 0 28px}
+#layanan .stk .now{display:block;position:sticky;top:65px;z-index:5;margin:0 -20px 4px;padding:9px 20px;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+}
+.cta-band{background:radial-gradient(700px 300px at 90% 0%,rgba(57,126,116,.45),transparent 60%),linear-gradient(180deg,#202426 0%,#14181a 100%);padding-bottom:88px}
+footer{border-top:0}
