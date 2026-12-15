@@ -431,7 +431,7 @@ section{padding:60px 0}
 }
 
 /* v21e: ornamen halus antar section */
-#layanan,#cara,#kenapa,#faq{position:relative;overflow:hidden}
+#layanan,#cara,#kenapa,#faq{position:relative;overflow:clip}
 #layanan>.wrap,#cara>.wrap,#kenapa>.wrap,#faq>.wrap{position:relative;z-index:1}
 #layanan::before,#cara::before,#kenapa::before,#faq::before{content:"";position:absolute;pointer-events:none;z-index:0}
 /* titik-titik memudar */
@@ -474,3 +474,18 @@ details.sd,details.sd:last-of-type,details.sd:first-of-type{margin-top:16px;bord
 #layanan .whylist .why+.why{margin-top:0}
 @media(max-width:900px){#layanan .faqgrid{gap:44px}#layanan h2{padding-bottom:0}}
 @media(max-width:760px){#layanan .whylist .why{padding:28px 0}.sd summary{width:100%;justify-content:space-between}}
+
+/* v21j: judul besar vs isi ringan, judul kiri ikut scroll (sticky), keterangan layanan aktif */
+.stk .now{display:none}
+@media(min-width:901px){
+.faqgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:0;align-items:start}
+.faqgrid>h2,.stk h2{position:static;margin:0}
+.faqgrid>h2,.stk{position:sticky;top:132px;align-self:start;padding-right:56px}
+.faqgrid h2{font-size:46px;line-height:1.08;letter-spacing:-.03em;font-weight:700}
+.faqgrid>:last-child{border-left:1px solid var(--line);padding-left:56px}
+.faqgrid .whylist{border-top:0}
+.faqgrid .why p,.faqgrid details p{font-size:14.5px}
+.stk .now{display:block;margin:28px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+.stk .now span{display:inline-block;transition:opacity .14s,transform .14s}
+.stk .now span.chg{opacity:0;transform:translateY(4px)}
+}
