@@ -539,28 +539,39 @@ footer .fcol a{display:flex;align-items:center;min-height:44px;width:100%;overfl
 footer .fbottom{margin-top:24px;padding:20px 20px 104px;line-height:1.6}
 }
 
-/* v22: kuis pendek terpandu -> WhatsApp terisi (garis tipis, tanpa kartu) */
+/* v22: kuis terpandu = panggung (stage) ala quiz-funnel: pertanyaan besar, opsi tombol berhuruf, terpilih tegas */
 .pmhint{margin:18px 0 0;max-width:34ch;color:var(--muted);font-size:15.5px;line-height:1.65}
-.qprog{display:flex;gap:6px}
-.qprog i{flex:1;height:2px;background:var(--line);transition:background .3s}
+.qz{position:relative;background:#fff;border:1px solid var(--line);border-top:0;padding:0 36px 14px}
+.qprog{display:flex;gap:3px;margin:0 -37px;height:3px}
+.qprog i{flex:1;background:var(--line);transition:background .35s}
 .qprog i.on{background:var(--teal)}
-.qmeta{display:flex;justify-content:space-between;align-items:center;min-height:44px;margin-bottom:6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
-.qs h3{margin:6px 0 22px;font-size:30px;line-height:1.15;letter-spacing:-.02em;font-weight:700;color:var(--ink);outline:0}
-.qopts{border-top:1px solid var(--line)}
-.qo{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:68px;padding:16px 4px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:20px;font-weight:600;letter-spacing:-.01em;color:var(--ink);text-align:left;cursor:pointer;transition:color .15s,padding .2s}
-.qo i{flex:0 0 auto;width:10px;height:10px;border-right:2px solid #9bb3ad;border-top:2px solid #9bb3ad;transform:rotate(45deg);transition:border-color .15s,transform .2s}
-.qo:hover,.qo:focus-visible{color:var(--teal-dark);padding-left:10px}
-.qo:hover i,.qo:focus-visible i{border-color:var(--teal);transform:rotate(45deg) translate(3px,-3px)}
-.qo:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
-.qsum{margin:-6px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:18px;font-weight:600;line-height:1.5;color:var(--teal-dark)}
-.pmgo{margin-top:28px}
-.qfoot{display:flex;gap:20px;align-items:center;min-height:44px;margin-top:18px}
+.qmeta{display:flex;justify-content:space-between;align-items:center;min-height:56px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.qs h3{margin:10px 0 30px;font-size:36px;line-height:1.1;letter-spacing:-.025em;font-weight:700;color:var(--ink);outline:0;max-width:16ch}
+.qopts{display:flex;flex-direction:column;gap:10px}
+.qo{display:flex;align-items:center;gap:16px;width:100%;min-height:62px;padding:10px 18px 10px 12px;border:1.5px solid #cfd8d5;border-radius:3px;background:#fff;font:inherit;font-size:18px;font-weight:600;color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,background .15s,color .15s,transform .15s}
+.qk{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:1.5px solid #b7c4c0;border-radius:3px;background:#fff;font-size:13px;font-weight:700;color:var(--muted);transition:all .15s}
+.qo span{flex:1}
+.qo i{flex:0 0 auto;width:18px;height:10px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg) translateY(-2px) scale(0);transition:transform .18s}
+.qo:hover{border-color:var(--teal);background:#f3f8f7}
+.qo:hover .qk{border-color:var(--teal);color:var(--teal-dark)}
+.qo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.qo.sel{border-color:var(--teal);background:var(--teal);color:#fff}
+.qo.sel .qk{background:#fff;border-color:#fff;color:var(--teal-dark)}
+.qo.sel i{transform:rotate(-45deg) translateY(-2px) scale(1)}
+.qsum{margin:0 0 4px;display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line)}
+.qsum dt,.qsum dd{margin:0;padding:15px 0;border-bottom:1px solid var(--line)}
+.qsum dt{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:19px}
+.qsum dd{font-size:19px;font-weight:600;color:var(--ink)}
+.qsum dd::first-letter{text-transform:uppercase}
+.pmgo{margin-top:26px}
+.qfoot{display:flex;gap:20px;align-items:center;min-height:44px;margin-top:20px}
 .qlink{padding:0;border:0;background:none;font:inherit;font-size:14.5px;font-weight:600;color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b7d3cd;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
 .qmeta .qlink{font-size:13px;text-transform:none;letter-spacing:0}
 .qlink:hover{text-decoration-color:var(--teal)}
-.qin{animation:qin .26s ease both}
-@keyframes qin{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.qin{animation:none}.qo,.qo i,.qprog i{transition:none}}
+.qin{animation:qin .28s ease both}
+@keyframes qin{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.qin{animation:none}.qo,.qo i,.qk,.qprog i{transition:none}}
+@media(max-width:560px){.qz{padding:0 18px 10px}.qprog{margin:0 -18px}.qs h3{font-size:28px;margin-bottom:22px}.qo{font-size:17px;min-height:58px;gap:12px}.qsum{grid-template-columns:80px 1fr}}
 .areacheck{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 .areacheck label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
 .areacheck select{width:100%;min-height:48px;padding:0 14px;border:1px solid #b7d3cd;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
