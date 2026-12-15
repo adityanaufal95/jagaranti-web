@@ -400,3 +400,31 @@ section{padding:60px 0}
 .dark-hero .trust div.t span{font-size:13.5px;line-height:1.4}
 .ti{flex:0 0 32px;width:32px;height:32px}
 }
+
+/* v21c: kurangi kesan "kartu", pakai border tipis & minim latar */
+.dark-hero .trust .tg{background:none!important;border-radius:0;padding:0;gap:0;border-top:1px solid rgba(255,255,255,.18);grid-template-columns:repeat(4,1fr)}
+.dark-hero .trust div.t{background:none!important;border:0!important;border-radius:0;padding:22px 20px 0!important;flex-direction:row;align-items:center;gap:12px}
+.dark-hero .trust div.t+div.t{border-left:1px solid rgba(255,255,255,.14)!important}
+.dark-hero .trust div.t:first-child{padding-left:0!important}
+.ti{background:none!important;width:auto;height:auto;flex:0 0 auto;color:#fff;border-radius:0}
+.ti svg{width:22px;height:22px;stroke:#fff}
+.dark-hero .trust div.t span{font-size:14.5px}
+/* layanan & kenapa: baris dengan garis tipis, bukan kartu */
+.whylist{gap:0;border-top:1px solid var(--line)}
+.whylist .why{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:24px 4px;box-shadow:none}
+.whylist .why:hover,.js-rv .whylist .why.rv.in:hover{transform:none;box-shadow:none;border-color:var(--line);background:none}
+.svc .icon{background:none;border:1px solid #c9d8d4;border-radius:50%}
+.wi{border-radius:50%}
+.stepper .sic{box-shadow:none;border-radius:50%}
+.sd summary{background:none;border:1px solid #b7d3cd;border-radius:999px}
+.sd summary:hover{background:var(--teal-soft)}
+@media(max-width:760px){
+.dark-hero .trust .tg{grid-template-columns:1fr 1fr;border-top:1px solid rgba(255,255,255,.18)}
+.dark-hero .trust div.t{padding:16px 12px 16px 0!important;flex-direction:column;align-items:flex-start;gap:8px;border:0!important;border-radius:0;background:none!important}
+.dark-hero .trust div.t+div.t{border-left:0!important}
+.dark-hero .trust div.t:nth-child(even){border-left:1px solid rgba(255,255,255,.14)!important;padding-left:16px!important}
+.dark-hero .trust div.t:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)!important}
+.ti svg{width:22px;height:22px}
+.dark-hero .trust div.t span{font-size:13.5px}
+.whylist .why{padding:20px 0}
+}
