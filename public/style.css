@@ -496,3 +496,9 @@ section{padding:60px 0}
 .sd[open] .sdb li b{display:inline;color:#fff;font-weight:600;font-size:inherit;margin:0}
 @media(max-width:900px){.sd[open] .sdb{grid-template-columns:1fr}.sd[open] .sdb .sg:nth-child(2){border-top:1px solid rgba(255,255,255,.14)}}
 @media(max-width:760px){.sd[open] .sdb{margin:16px 0 0 -54px;padding:6px 22px 10px}.sd[open] .sdb .sg{padding:20px 0 18px}.sd[open] .sdb h4{font-size:18px}}
+
+/* v21h: gambar hero HP tampil utuh, tidak terpotong */
+@media(max-width:760px){
+.dark-hero .art{overflow:visible;padding:0 2px}
+.dark-hero .art svg{width:100%;max-width:100%;margin-left:0;display:block}
+}
