@@ -454,17 +454,23 @@ section{padding:60px 0}
 .dark-hero .art svg{width:100%;max-width:100%;margin-left:0;display:block}
 }
 
-/* v21i: detail layanan = accordion gaya FAQ, pola sama untuk 5 kartu */
-.sd{margin-top:14px;border-top:1px solid var(--line);padding:0}
-.sd summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;padding:10px 0;font-size:15px;font-weight:600;color:var(--teal-dark);cursor:pointer;list-style:none}
+/* v21i: detail layanan = tombol pill outline + panel polos, pola sama untuk 5 kartu */
+details.sd,details.sd:last-of-type,details.sd:first-of-type{margin-top:16px;border:0!important;padding:0}
+.sd summary{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border:1px solid #b7d3cd;border-radius:999px;background:none;font-size:14px;font-weight:700;color:var(--teal-dark);cursor:pointer;list-style:none;transition:background .15s}
 .sd summary::-webkit-details-marker{display:none}
-.sd summary::after{content:"+";font-size:24px;line-height:1;color:var(--teal);font-weight:400}
-.sd[open] summary::after{content:"\2212"}
-.sd summary:hover{color:var(--ink)}
-.sdb{padding:2px 0 8px}
-.sdb .sg{padding:14px 0 0}
+.sd summary:hover{background:var(--teal-soft);color:var(--teal-dark)}
+.sd summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s;font-size:0}
+.sd[open] summary::after{content:"";transform:rotate(-135deg) translateY(-2px)}
+.sdb{margin-top:18px;padding:4px 0 6px;border-top:1px solid var(--line)}
+.sdb .sg{padding:16px 0 0}
 .sdb h4{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--ink);letter-spacing:0;text-transform:none}
 .sdb ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .sdb li{position:static;padding:0;font-size:14.5px;line-height:1.65;color:var(--muted)}
 .sdb li::before{content:none}
 .sdb li b{color:var(--ink);font-weight:600}
+/* jarak: judul vs daftar, antar layanan */
+#layanan .whylist{margin-top:0}
+#layanan .whylist .why{padding:34px 4px}
+#layanan .whylist .why+.why{margin-top:0}
+@media(max-width:900px){#layanan .faqgrid{gap:44px}#layanan h2{padding-bottom:0}}
+@media(max-width:760px){#layanan .whylist .why{padding:28px 0}.sd summary{width:100%;justify-content:space-between}}
