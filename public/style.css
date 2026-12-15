@@ -665,3 +665,10 @@ a.qo{text-decoration:none}
 .rs-msg{padding:16px;border-radius:6px;border-left:3px solid var(--teal);background:#fff;box-shadow:0 0 0 1px var(--line) inset}
 .rs-msg p{margin:0;font-size:15px;line-height:1.6;color:var(--ink)}
 @media(max-width:560px){.rs-top{grid-template-columns:1fr}.qopts.g2x{gap:8px}.qrow{gap:8px}.qrow .btn{padding:0 20px}.qrow .qbtn{padding:0 10px;font-size:13.5px;gap:6px}.qrow .btn-wa{padding:0 16px;font-size:14.5px}}
+
+/* v22f tombol Lanjut */
+.qrow #qnext{font-family:inherit;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.qrow #qnext svg{flex:none;transition:transform .2s}
+.qrow #qnext:not([disabled]):hover svg{transform:translateX(3px)}
+.qrow #qnext[disabled]{opacity:1;background:#e6ebea;color:#8a9694;box-shadow:none;cursor:not-allowed}
+@media(max-width:560px){.qrow:has(#qnext:not([hidden])){position:sticky;bottom:0;z-index:5;margin:20px -2px 0;padding:12px 2px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg-alt) 65%,transparent)}.qrow #qnext{flex:1 1 auto;width:100%}}
