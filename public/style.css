@@ -629,3 +629,16 @@ footer .fbottom{margin-top:24px;padding:20px 20px 104px;line-height:1.6}
 .qfoot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;min-height:0}
 @media(max-width:480px){.qfoot .qbtn{width:100%}}
 .qo:hover .qk,.qo.sel .qk,.qo:focus-visible .qk{background:none;border:0}
+
+/* v22d: langkah 2 multi-pilih (ubin tanpa ikon + penanda), tombol Lanjut, ubin tautan */
+.qopts.g2{grid-template-columns:repeat(3,1fr)}
+a.qo{text-decoration:none}
+.qhint{margin:-14px 0 20px;color:var(--muted);font-size:15px}
+.qo.mu{min-height:96px;padding:16px 44px 16px 16px;justify-content:flex-end;font-size:15.5px}
+.qo.mu::after{display:block;content:"";position:absolute;top:14px;right:14px;width:18px;height:18px;border:1.5px solid #aebfba;border-radius:50%;transition:opacity .18s}
+.qo.mu.sel::after{opacity:0}
+.qo.mu i{top:17px;right:14px}
+.qo.mu:hover,.qo.mu.sel{padding:16px 44px 16px 16px}
+.qnext{margin-top:20px}
+.qnext .btn[disabled]{opacity:.4;cursor:not-allowed;pointer-events:none}
+@media(max-width:560px){.qopts.g2{grid-template-columns:1fr 1fr}.qo.mu{min-height:92px;padding:12px 38px 12px 12px;font-size:14px}.qo.mu:hover,.qo.mu.sel{padding:12px 38px 12px 12px}.qo.mu::after{top:12px;right:12px}.qo.mu i{top:15px;right:12px}.qnext .btn{width:100%}}
