@@ -538,3 +538,139 @@ footer .fcol h4{margin:0 0 4px}
 footer .fcol a{display:flex;align-items:center;min-height:44px;width:100%;overflow-wrap:anywhere}
 footer .fbottom{margin-top:24px;padding:20px 20px 104px;line-height:1.6}
 }
+
+/* v22: kuis terpandu = panggung (stage) ala quiz-funnel: pertanyaan besar, opsi tombol berhuruf, terpilih tegas */
+.pmhint{margin:18px 0 0;max-width:34ch;color:var(--muted);font-size:15.5px;line-height:1.65}
+.qz{position:relative;background:#fff;border:1px solid var(--line);border-top:0;padding:0 36px 14px}
+.qprog{display:flex;gap:3px;margin:0 -37px;height:3px}
+.qprog i{flex:1;background:var(--line);transition:background .35s}
+.qprog i.on{background:var(--teal)}
+.qmeta{display:flex;justify-content:space-between;align-items:center;min-height:56px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.qs h3{margin:10px 0 30px;font-size:36px;line-height:1.1;letter-spacing:-.025em;font-weight:700;color:var(--ink);outline:0;max-width:16ch}
+.qopts{display:flex;flex-direction:column;gap:10px}
+.qo{display:flex;align-items:center;gap:16px;width:100%;min-height:68px;padding:10px 18px 10px 12px;border:1.5px solid #cfd8d5;border-radius:3px;background:#fff;font:inherit;font-size:18px;font-weight:600;color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,background .15s,color .15s,transform .15s}
+.qk{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1.5px solid #b7d3cd;border-radius:3px;background:#fff;color:var(--teal);transition:all .15s}
+.qk svg{width:22px;height:22px}
+.qo .ql{flex:1}
+.qo i{flex:0 0 auto;width:18px;height:10px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg) translateY(-2px) scale(0);transition:transform .18s}
+.qo:hover{border-color:var(--teal);background:#f3f8f7}
+.qo:hover .qk{border-color:var(--teal);color:var(--teal-dark);background:#fff}
+.qo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.qo.sel{border-color:var(--teal);background:var(--teal);color:#fff}
+.qo.sel .qk{background:#fff;border-color:#fff;color:var(--teal-dark)}
+.qo.sel i{transform:rotate(-45deg) translateY(-2px) scale(1)}
+.qsum{margin:0 0 4px;display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line)}
+.qsum dt,.qsum dd{margin:0;padding:15px 0;border-bottom:1px solid var(--line)}
+.qsum dt{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:19px}
+.qsum dd{font-size:19px;font-weight:600;color:var(--ink)}
+.qsum dd::first-letter{text-transform:uppercase}
+.pmgo{margin-top:26px}
+.qfoot{display:flex;gap:20px;align-items:center;min-height:44px;margin-top:20px}
+.qlink{padding:0;border:0;background:none;font:inherit;font-size:14.5px;font-weight:600;color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b7d3cd;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+.qmeta .qlink{font-size:13px;text-transform:none;letter-spacing:0}
+.qlink:hover{text-decoration-color:var(--teal)}
+.qin{animation:qin .28s ease both}
+@keyframes qin{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.qin{animation:none}.qo,.qo i,.qk,.qprog i{transition:none}}
+@media(max-width:560px){.qz{padding:0 18px 10px}.qprog{margin:0 -18px}.qs h3{font-size:28px;margin-bottom:22px}.qo{font-size:17px;min-height:58px;gap:12px}.qsum{grid-template-columns:80px 1fr}}
+.areacheck{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.areacheck label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark)}
+.areacheck select{width:100%;min-height:48px;padding:0 14px;border:1px solid #b7d3cd;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
+.areacheck p{margin:10px 0 0;color:var(--muted);font-size:15px}
+@media(max-width:900px){.pmgo .btn{width:100%}}
+@media(max-width:560px){.qs h3{font-size:26px}.qo{font-size:18px;min-height:64px}}
+.qlink[hidden],.qs[hidden],.areacheck[hidden]{display:none!important}
+
+/* v22c: pilihan kuis = ubin rata tanpa bingkai (sorotan kursor), tombol sekunder halus */
+.qz{border:0;background:none;padding:0}
+.qprog{margin:0}
+.qmeta{min-height:64px}
+.qs h3{max-width:none}
+.qopts{display:grid;gap:10px}
+.qopts.g6{grid-template-columns:repeat(3,1fr)}
+.qopts.g3{grid-template-columns:repeat(3,1fr)}
+.qo{position:relative;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:22px;min-height:150px;padding:18px;border:0;border-radius:6px;overflow:hidden;background:radial-gradient(200px circle at var(--mx,50%) var(--my,50%),rgba(57,126,116,0),rgba(57,126,116,0) 100%),#f0f5f4;font-size:16.5px;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:var(--ink);text-align:left;transition:background-color .2s,color .2s,transform .18s}
+.qo:hover{background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(57,126,116,.24),rgba(57,126,116,0) 70%),#f0f5f4;padding:18px;color:var(--ink)}
+.qo:active{transform:scale(.985)}
+.qo .qk{width:auto;height:auto;border:0;background:none;color:var(--teal);transition:none}
+.qo .qk svg{width:30px;height:30px;stroke-width:1.6}
+.qo:hover .qk{transform:none}
+.qo .ql{flex:0 0 auto}
+.qo::before,.qo::after{display:none}
+.qo i{position:absolute;top:18px;right:18px;width:18px;height:10px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) scale(0);transition:transform .18s}
+.qo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.qo.sel{background:var(--teal);color:#fff;padding:18px}
+.qo.sel .qk{color:#fff}
+.qo.sel i{transform:rotate(-45deg) scale(1)}
+.qin .qo{animation:qup .45s cubic-bezier(.2,.7,.2,1) both}
+.qin .qo:nth-child(2){animation-delay:.04s}.qin .qo:nth-child(3){animation-delay:.08s}.qin .qo:nth-child(4){animation-delay:.12s}.qin .qo:nth-child(5){animation-delay:.16s}.qin .qo:nth-child(6){animation-delay:.2s}
+@keyframes qup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.qin .qo{animation:none}}
+@media(max-width:560px){
+.qopts.g6{grid-template-columns:1fr 1fr}
+.qo{min-height:128px;padding:14px;font-size:15px;gap:16px}
+.qo:hover,.qo.sel{padding:14px}
+.qo i{top:14px;right:14px}
+.qopts.g3{gap:8px}
+.qopts.g3 .qo{min-height:118px;padding:12px;font-size:14px}
+.qopts.g3 .qo:hover,.qopts.g3 .qo.sel{padding:12px}
+.qopts.g3 .qo i{top:10px;right:10px}
+.qo .qk svg{width:26px;height:26px}
+}
+.qbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid #cfdad7;border-radius:999px;background:#fff;font:inherit;font-size:14.5px;font-weight:600;color:var(--teal-dark);text-decoration:none;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s,transform .15s,box-shadow .18s}
+.qbtn svg{width:17px;height:17px;flex:0 0 auto;transition:transform .2s}
+.qbtn:hover{background:var(--teal-soft);border-color:var(--teal);box-shadow:0 2px 10px rgba(57,126,116,.12)}
+.qbtn:active{transform:scale(.97)}
+.qbtn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+#qback:hover svg{transform:translateX(-3px)}
+.qbtn[hidden]{display:none!important}
+.qmeta .qbtn{min-height:40px;padding:0 14px;font-size:13.5px;text-transform:none;letter-spacing:0}
+.qfoot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;min-height:0}
+@media(max-width:480px){.qfoot .qbtn{width:100%}}
+.qo:hover .qk,.qo.sel .qk,.qo:focus-visible .qk{background:none;border:0}
+
+/* v22d: langkah 2 multi-pilih (ubin tanpa ikon + penanda), tombol Lanjut, ubin tautan */
+.qopts.g2{grid-template-columns:repeat(3,1fr)}
+a.qo{text-decoration:none}
+.qhint{margin:-14px 0 20px;color:var(--muted);font-size:15px}
+.qo.mu{min-height:96px;padding:16px 44px 16px 16px;justify-content:flex-end;font-size:15.5px}
+.qo.mu::after{display:block;content:"";position:absolute;top:14px;right:14px;width:18px;height:18px;border:1.5px solid #aebfba;border-radius:50%;transition:opacity .18s}
+.qo.mu.sel::after{opacity:0}
+.qo.mu i{top:17px;right:14px}
+.qo.mu:hover,.qo.mu.sel{padding:16px 44px 16px 16px}
+.qnext{margin-top:20px}
+.qnext .btn[disabled]{opacity:.4;cursor:not-allowed;pointer-events:none}
+@media(max-width:560px){.qopts.g2{grid-template-columns:1fr 1fr}.qo.mu{min-height:92px;padding:12px 38px 12px 12px;font-size:14px}.qo.mu:hover,.qo.mu.sel{padding:12px 38px 12px 12px}.qo.mu::after{top:12px;right:12px}.qo.mu i{top:15px;right:12px}.qnext .btn{width:100%}}
+
+/* v22e: baris tombol sejajar, langkah 3 dua ubin, layar hasil spesifik */
+.qopts.g2x{grid-template-columns:1fr 1fr}
+.qrow{display:flex;gap:10px;align-items:stretch;margin-top:20px}
+.qrow[hidden],.qrow [hidden]{display:none!important}
+.qrow .btn,.qrow .qbtn{min-height:50px;white-space:nowrap}
+.qrow .btn{padding:0 26px;font-size:15.5px;width:auto}
+.qrow .btn-wa{padding:0 24px;font-size:15.5px}
+.qrow .btn-wa svg{width:20px;height:20px}
+.qrow .qbtn{flex:1 1 auto;min-width:0;padding:0 16px}
+.qr{display:grid;gap:10px}
+.rs-top{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rs-t{display:flex;align-items:center;gap:14px;padding:16px;border-radius:6px;background:#f0f5f4}
+.rs-t .qk{color:var(--teal);flex:0 0 auto;border:0;background:none;width:auto;height:auto}
+.rs-t .qk svg{width:30px;height:30px;stroke-width:1.6}
+.rs-t small,.rs-blk small,.rs-msg small{display:block;margin-bottom:4px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.rs-t b{display:block;font-size:16px;line-height:1.25;color:var(--ink)}
+.rs-blk{padding:16px;border-radius:6px;background:#f0f5f4}
+.rs-list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
+.rs-list li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;font-weight:600;line-height:1.4;color:var(--ink)}
+.rs-list svg{flex:0 0 auto;width:18px;height:18px;margin-top:1px;color:var(--teal)}
+.rs-msg{padding:16px;border-radius:6px;border-left:3px solid var(--teal);background:#fff;box-shadow:0 0 0 1px var(--line) inset}
+.rs-msg p{margin:0;font-size:15px;line-height:1.6;color:var(--ink)}
+@media(max-width:560px){.rs-top{grid-template-columns:1fr}.qopts.g2x{gap:8px}.qrow{gap:8px}.qrow .btn{padding:0 20px}.qrow .qbtn{padding:0 10px;font-size:13.5px;gap:6px}.qrow .btn-wa{padding:0 16px;font-size:14.5px}}
+
+/* v22f tombol Lanjut */
+.qrow #qnext{font-family:inherit;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.qrow #qnext svg{flex:none;transition:transform .2s}
+.qrow #qnext:not([disabled]):hover svg{transform:translateX(3px)}
+.qrow #qnext[disabled]{opacity:1;background:#e6ebea;color:#8a9694;box-shadow:none;cursor:not-allowed}
+@media(max-width:560px){.qrow:has(#qnext:not([hidden])){position:sticky;bottom:0;z-index:5;margin:20px -2px 0;padding:12px 2px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg-alt) 65%,transparent)}.qrow #qnext{flex:1 1 auto;width:100%}}
+
+.rs-note{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:var(--muted)}
