@@ -463,3 +463,21 @@ section{padding:60px 0}
 #faq::before{width:240px;height:200px}
 #cara::before,#kenapa::before{width:340px;height:300px}
 }
+
+/* v21f: detail layanan listrik, rapi per kelompok */
+.sdb{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;row-gap:0;border-top:0;padding-top:6px;margin-top:6px}
+.sdb .sg{padding:20px 0 18px;border-top:1px solid var(--line)}
+.sdb h4{margin:0 0 12px;font-size:12px;letter-spacing:.12em;color:var(--teal-dark)}
+.sdb ul{gap:12px}
+.sdb li{padding-left:16px;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.sdb li::before{top:.7em;width:5px;height:5px;background:none;border:0;border-top:1.5px solid var(--teal);border-radius:0;width:8px;height:0}
+.sdb li b{display:block;color:var(--ink);font-weight:600;font-size:15px;margin-bottom:1px}
+.sdb .sg:first-child{grid-column:1/-1}
+.sdb .sg:first-child ul{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}
+@media(max-width:900px){.sdb{grid-template-columns:1fr}.sdb .sg:first-child ul{grid-template-columns:1fr}}
+@media(max-width:760px){
+.sdb{column-gap:0}
+.sdb .sg{padding:16px 0 14px}
+.sdb h4{margin-bottom:10px}
+.sdb ul{gap:10px}
+}
