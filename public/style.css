@@ -623,7 +623,6 @@ footer .fbottom{margin-top:24px;padding:20px 20px 104px;line-height:1.6}
 .qbtn:active{transform:scale(.97)}
 .qbtn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 #qback:hover svg{transform:translateX(-3px)}
-#qskip svg{color:#25a35a}
 .qbtn[hidden]{display:none!important}
 .qmeta .qbtn{min-height:40px;padding:0 14px;font-size:13.5px;text-transform:none;letter-spacing:0}
 .qfoot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;min-height:0}
