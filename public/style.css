@@ -580,3 +580,45 @@ footer .fbottom{margin-top:24px;padding:20px 20px 104px;line-height:1.6}
 @media(max-width:900px){.pmgo .btn{width:100%}}
 @media(max-width:560px){.qs h3{font-size:26px}.qo{font-size:18px;min-height:64px}}
 .qlink[hidden],.qs[hidden],.areacheck[hidden]{display:none!important}
+
+/* v22b: pilihan kuis tanpa bingkai. Varian 1 (default): tipografi besar + ikon, garis bawah menyapu, opsi lain meredup, muncul berurutan. Varian 2 (?kuis=2): ubin warna rata dengan sorotan mengikuti kursor. */
+.qz{border:0;background:none;padding:0}
+.qprog{margin:0}
+.qmeta{min-height:60px}
+.qopts{gap:0}
+.qo{position:relative;border:0;border-radius:0;background:none;padding:14px 4px;min-height:78px;gap:20px;font-size:28px;font-weight:700;letter-spacing:-.025em;line-height:1.15;color:var(--ink);transition:color .2s,opacity .25s,transform .25s}
+.qo::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line)}
+.qo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.qo .qk{width:auto;height:auto;border:0;border-radius:0;background:none;color:var(--teal);transition:transform .25s,color .2s}
+.qo .qk svg{width:34px;height:34px;stroke-width:1.5}
+.qo:hover,.qo:focus-visible{background:none;border:0;color:var(--teal-dark);padding-left:4px}
+.qo:hover .qk{background:none;border:0;color:var(--teal);transform:translateX(4px) scale(1.06)}
+.qo:hover::after,.qo:focus-visible::after,.qo.sel::after{transform:scaleX(1)}
+.qo:focus-visible{outline:0}
+.qo:focus-visible::before{background:var(--teal)}
+.qo i{width:20px;height:11px;border-color:var(--teal)}
+.qo.sel{background:none;color:var(--teal-dark)}
+.qo.sel .qk{background:none;border:0;color:var(--teal)}
+.qo.sel i{transform:rotate(-45deg) translateY(-2px) scale(1)}
+.qo.sel i{border-color:var(--teal)}
+@media(hover:hover){.qopts:hover .qo:not(:hover){opacity:.38}}
+.qin .qo{animation:qup .5s cubic-bezier(.2,.7,.2,1) both}
+.qin .qo:nth-child(2){animation-delay:.05s}.qin .qo:nth-child(3){animation-delay:.1s}.qin .qo:nth-child(4){animation-delay:.15s}.qin .qo:nth-child(5){animation-delay:.2s}
+@keyframes qup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.qin .qo{animation:none}.qo::after{transition:none}}
+@media(max-width:560px){.qo{font-size:21px;min-height:68px;gap:14px}.qo .qk svg{width:28px;height:28px}}
+/* varian 2 */
+.qv2 .qopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qv2 .qo:last-child:nth-child(odd){grid-column:1/-1}
+.qv2 .qo{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:26px;min-height:136px;padding:20px;border-radius:6px;background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),rgba(57,126,116,0) 0,rgba(57,126,116,0) 100%),#f0f5f4;font-size:18px;letter-spacing:-.01em;overflow:hidden}
+.qv2 .qo:hover{background:radial-gradient(200px circle at var(--mx,50%) var(--my,50%),rgba(57,126,116,.22),rgba(57,126,116,0) 70%),#f0f5f4;padding:20px;color:var(--ink)}
+.qv2 .qo::before,.qv2 .qo::after{display:none}
+.qv2 .qo .qk svg{width:30px;height:30px}
+.qv2 .qo:hover .qk{transform:none}
+.qv2 .qo .ql{flex:0 0 auto}
+.qv2 .qo i{position:absolute;top:20px;right:20px}
+.qv2 .qo.sel{background:var(--teal);color:#fff}
+.qv2 .qo.sel .qk,.qv2 .qo.sel i{color:#fff;border-color:#fff}
+.qv2 .qo:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media(hover:hover){.qv2 .qopts:hover .qo:not(:hover){opacity:1}}
+@media(max-width:560px){.qv2 .qo{min-height:118px;padding:16px;font-size:16px}.qv2 .qo i{top:16px;right:16px}}
