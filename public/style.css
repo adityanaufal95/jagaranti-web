@@ -741,15 +741,12 @@ div.sd{margin-top:16px}
 .gnote b{color:var(--ink);font-weight:700}
 @media(max-width:760px){#masalah .whylist .why{padding:22px 0;gap:16px}#kerjakan .stk{position:static}.gnote{margin-top:36px}}
 /* v25 SEO: bagian repot, hook kartu, halaman layanan */
-#repot .rpgrid{border-top:1px solid var(--line);margin-top:44px}
-#repot .rp{display:grid;grid-template-columns:260px minmax(0,1fr) minmax(0,1.2fr);gap:8px 48px;align-items:start;padding:34px 0;border-bottom:1px solid var(--line)}
-#repot .rp h3{margin:0;font-size:21px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
-#repot .rp p{margin:0;font-size:15px;line-height:1.75;color:var(--muted)}
-#repot .rplink{white-space:nowrap;justify-self:start;display:inline-flex;align-items:center;gap:8px;align-self:start;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--teal-dark);text-decoration:none;padding-top:4px}
-#repot .rplink svg{transition:transform .2s}#repot .rplink:hover svg{transform:translateX(3px)}#repot .rplink:hover{color:var(--teal)}
-#repot .rpclose{margin:36px 0 0;max-width:760px;font-size:20px;line-height:1.65;font-weight:500;color:var(--ink)}
-@media(max-width:1000px){#repot .rp{grid-template-columns:1fr 1fr;gap:12px 36px}#repot .rplink{grid-column:1/-1;padding-top:0}}
-@media(max-width:700px){#repot .rpgrid{margin-top:32px}#repot .rp{grid-template-columns:1fr;gap:10px;padding:26px 0}#repot .rp h3{font-size:19px}#repot .rpclose{font-size:18px}}
+#repot .whylist .why.svc{padding:36px 4px;gap:22px}
+#repot .why.svc h3{margin:6px 0 10px;font-size:19px;line-height:1.35}
+#repot .why.svc p{margin:0;font-size:15px;line-height:1.75}
+#repot .rplink{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);text-decoration:none}
+#repot .rpclose{margin:36px 4px 0;max-width:620px;font-size:19px;line-height:1.65;font-weight:500;color:var(--ink)}
+@media(max-width:760px){#repot .whylist .why.svc{padding:28px 0;gap:16px}#repot .rpclose{margin:28px 0 0;font-size:17px}}
 .svc .svc-hook{margin:0 0 8px;font-weight:600;color:var(--ink)}
 .ctabtn .back{margin-top:6px;font-size:14px;color:var(--on-dark);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);align-self:flex-start;padding-bottom:2px}
 .ctabtn .back:hover{color:#fff;border-color:#fff}
