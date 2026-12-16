@@ -690,3 +690,21 @@ a.qo{text-decoration:none}
 #tentang .whylist .why .abwhen+.abwhen{margin-top:14px}
 #tentang .why .abwhen b{color:var(--ink);font-weight:700}
 @media(max-width:760px){#tentang .whylist .why{padding:32px 0;gap:16px}#tentang .whylist .why h3{margin-bottom:12px;font-size:18px}#tentang .whylist .why p{font-size:15px;line-height:1.75}}
+/* v23c ritme baca section lain: hanya spacing & line-height */
+#kenapa .whylist .why{padding:36px 4px;gap:22px}
+#kenapa .whylist .why h3{margin:0 0 10px}
+#kenapa .whylist .why p{font-size:15px;line-height:1.75}
+#layanan .whylist .why{padding:40px 4px}
+#layanan .whylist .svc p{font-size:15px;line-height:1.75}
+#layanan .whylist .svc .sd{margin-top:22px}
+#cara .stepper h3{margin:0 0 10px}
+#cara .stepper p{font-size:15px;line-height:1.75}
+#faq details{padding:26px 0}
+#faq details p{font-size:15px;line-height:1.8;margin:14px 0 0}
+#pilih .qs h3{margin-bottom:20px}
+#pilih .qhint{margin:-8px 0 22px;line-height:1.6}
+#pilih .stk .pmhint{margin-top:18px;line-height:1.75}
+#pilih .qprog{margin-bottom:22px}
+#pilih .qmeta{margin-bottom:28px}
+#kontak .ctagrid p{margin-top:14px;line-height:1.75}
+@media(max-width:760px){#kenapa .whylist .why{padding:28px 0;gap:16px}#layanan .whylist .why{padding:32px 0}#faq details{padding:22px 0}#cara .stepper p{line-height:1.7}#pilih .qmeta{margin-bottom:22px}}
