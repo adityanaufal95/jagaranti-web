@@ -708,3 +708,11 @@ a.qo{text-decoration:none}
 #pilih .qmeta{margin-bottom:28px}
 #kontak .ctagrid p{margin-top:14px;line-height:1.75}
 @media(max-width:760px){#kenapa .whylist .why{padding:28px 0;gap:16px}#layanan .whylist .why{padding:32px 0}#faq details{padding:22px 0}#cara .stepper p{line-height:1.7}#pilih .qmeta{margin-bottom:22px}}
+/* v23d */
+#tentang .whylist .why:last-child{border-bottom:0}
+#kontak .btn-wa{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.38);box-shadow:none;gap:12px;padding:0 28px;transition:border-color .2s,background-color .2s,transform .2s}
+#kontak .btn-wa svg:first-child{color:#7fc4b8}
+#kontak .btn-wa .ar{transition:transform .2s}
+#kontak .btn-wa:hover{background:rgba(255,255,255,.07);border-color:#fff;transform:none}
+#kontak .btn-wa:hover .ar{transform:translateX(4px)}
+#kontak .btn-wa:focus-visible{outline:2px solid #7fc4b8;outline-offset:3px}
