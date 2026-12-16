@@ -730,7 +730,7 @@ div.sd{margin-top:16px}
 .crumb a{color:var(--on-dark);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
 .crumb a:hover{color:#fff;border-color:#fff}
 .crumb [aria-current]{color:#fff}
-@media(max-width:760px){.svc-hero{padding-bottom:56px}.svc-hero h1{font-size:30px}}
+@media(max-width:760px){.svc-hero{padding-bottom:56px}.svc-hero h1{font-size:26px;line-height:1.2}}
 #masalah .whylist .why{padding:30px 4px;gap:22px;align-items:center}
 #masalah .whylist .why h3{margin:0;font-size:17px;line-height:1.5}
 #kerjakan .stk{position:sticky;top:132px;align-self:start}
@@ -751,10 +751,11 @@ div.sd{margin-top:16px}
 .ctabtn .back:hover{color:#fff;border-color:#fff}
 
 /* v26: penghubung antar section + hero halaman layanan */
-#repot .rpnext{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:36px 4px 0;border:1px solid #c9d8d4;border-radius:50%;color:var(--teal-dark);text-decoration:none;transition:background .15s,transform .2s}
-#repot .rpnext:hover{background:var(--teal-soft);transform:translateY(3px)}
-@media(max-width:760px){#repot .rpnext{margin:28px 0 0}}
+#repot .rpnext{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:36px 4px 0;max-width:520px;font-size:19px;line-height:1.6;font-weight:500;color:var(--ink)}
+#repot .rpnext svg{color:var(--teal)}
+@media(max-width:760px){#repot .rpnext{margin:28px 0 0;font-size:17px}}
 .svc-hero .hero-text{flex:1 1 440px;max-width:560px}
 .svc-hero .art{flex:1 1 380px;display:flex;justify-content:center;padding:0}
 .svc-hero .art svg{width:100%;max-width:520px;height:auto;display:block}
 @media(max-width:760px){.svc-hero .art{order:3;margin:8px 0 0;overflow:visible}.svc-hero .art svg{width:100%;max-width:none}}
+@media(max-width:400px){.svc-hero h1{font-size:24px}}
