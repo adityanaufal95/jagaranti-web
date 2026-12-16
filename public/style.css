@@ -716,3 +716,27 @@ a.qo{text-decoration:none}
 #kontak .btn-wa:hover{background:rgba(255,255,255,.07);border-color:#fff;transform:none}
 #kontak .btn-wa:hover .ar{transform:translateX(4px)}
 #kontak .btn-wa:focus-visible{outline:2px solid #7fc4b8;outline-offset:3px}
+/* v24 halaman per layanan */
+.sd-link{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border:1px solid #b7d3cd;border-radius:999px;font-size:14px;font-weight:700;color:var(--teal-dark);text-decoration:none;transition:background .15s}
+.sd-link:hover{background:var(--teal-soft)}
+.sd-link svg{transition:transform .2s}.sd-link:hover svg{transform:translateX(3px)}
+div.sd{margin-top:16px}
+@media(max-width:760px){.sd-link{width:100%;justify-content:space-between}}
+.svc-hero{padding-bottom:84px}
+.svc-hero .hero-text{max-width:720px}
+.svc-hero h1{font-size:44px;line-height:1.15;margin:0 0 20px}
+.svc-hero .hero-text p{max-width:640px;margin:0}
+.crumb{display:flex;gap:10px;align-items:center;margin:0 0 28px;font-size:13px;color:var(--on-dark)}
+.crumb a{color:var(--on-dark);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.crumb a:hover{color:#fff;border-color:#fff}
+.crumb [aria-current]{color:#fff}
+@media(max-width:760px){.svc-hero{padding-bottom:56px}.svc-hero h1{font-size:30px}}
+#masalah .whylist .why{padding:30px 4px;gap:22px;align-items:center}
+#masalah .whylist .why h3{margin:0;font-size:17px;line-height:1.5}
+#kerjakan .stk{position:sticky;top:132px;align-self:start}
+#kerjakan .stk h2{margin:0}
+#kerjakan .pmhint{margin:18px 0 0;font-size:16px;line-height:1.75;color:var(--muted)}
+#kerjakan .sdb{margin-top:0}
+.gnote{margin:48px 0 0;padding-top:24px;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--muted);max-width:640px}
+.gnote b{color:var(--ink);font-weight:700}
+@media(max-width:760px){#masalah .whylist .why{padding:22px 0;gap:16px}#kerjakan .stk{position:static}.gnote{margin-top:36px}}
