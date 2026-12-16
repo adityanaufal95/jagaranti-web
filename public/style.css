@@ -745,8 +745,16 @@ div.sd{margin-top:16px}
 #repot .why.svc h3{margin:6px 0 10px;font-size:19px;line-height:1.35}
 #repot .why.svc p{margin:0;font-size:15px;line-height:1.75}
 #repot .rplink{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);text-decoration:none}
-#repot .rpclose{margin:36px 4px 0;max-width:620px;font-size:19px;line-height:1.65;font-weight:500;color:var(--ink)}
-@media(max-width:760px){#repot .whylist .why.svc{padding:28px 0;gap:16px}#repot .rpclose{margin:28px 0 0;font-size:17px}}
+@media(max-width:760px){#repot .whylist .why.svc{padding:28px 0;gap:16px}}
 .svc .svc-hook{margin:0 0 8px;font-weight:600;color:var(--ink)}
 .ctabtn .back{margin-top:6px;font-size:14px;color:var(--on-dark);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);align-self:flex-start;padding-bottom:2px}
 .ctabtn .back:hover{color:#fff;border-color:#fff}
+
+/* v26: penghubung antar section + hero halaman layanan */
+#repot .rpnext{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:36px 4px 0;border:1px solid #c9d8d4;border-radius:50%;color:var(--teal-dark);text-decoration:none;transition:background .15s,transform .2s}
+#repot .rpnext:hover{background:var(--teal-soft);transform:translateY(3px)}
+@media(max-width:760px){#repot .rpnext{margin:28px 0 0}}
+.svc-hero .hero-text{flex:1 1 440px;max-width:560px}
+.svc-hero .art{flex:1 1 380px;display:flex;justify-content:center;padding:0}
+.svc-hero .art svg{width:100%;max-width:520px;height:auto;display:block}
+@media(max-width:760px){.svc-hero .art{order:3;margin:8px 0 0;overflow:visible}.svc-hero .art svg{width:100%;max-width:none}}
