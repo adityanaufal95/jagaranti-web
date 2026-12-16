@@ -759,3 +759,7 @@ div.sd{margin-top:16px}
 .svc-hero .art svg{width:100%;max-width:520px;height:auto;display:block}
 @media(max-width:760px){.svc-hero .art{order:3;margin:8px 0 0;overflow:visible}.svc-hero .art svg{width:100%;max-width:none}}
 @media(max-width:400px){.svc-hero h1{font-size:24px}}
+
+/* v28: ikon peringatan merah redup di kartu masalah (listrik, CCTV) */
+.redic #masalah .why .wi{background:#fbf1ef;color:#a8493f;border:1px solid rgba(168,73,63,.32)}
+.redic #masalah .why .wi svg{width:18px;height:18px}
