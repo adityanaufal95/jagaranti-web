@@ -759,3 +759,26 @@ div.sd{margin-top:16px}
 .svc-hero .art svg{width:100%;max-width:520px;height:auto;display:block}
 @media(max-width:760px){.svc-hero .art{order:3;margin:8px 0 0;overflow:visible}.svc-hero .art svg{width:100%;max-width:none}}
 @media(max-width:400px){.svc-hero h1{font-size:24px}}
+
+/* v27: stepper 5 langkah, Hasil kerja (flag hidden), tautan layanan lain */
+.stepper.s5{grid-template-columns:repeat(5,1fr);gap:20px}
+.stepper.s5 p{max-width:210px}
+@media(max-width:1100px){.stepper.s5{grid-template-columns:1fr;gap:0}
+.stepper.s5 li{padding:0 0 28px 72px;min-height:80px}
+.stepper.s5 li:last-child{padding-bottom:0}
+.stepper.s5 .sn{position:static;margin-bottom:6px}
+.stepper.s5 .sic{position:absolute;left:0;top:0}
+.stepper.s5 li:not(:last-child)::before{content:"";position:absolute;left:25px;top:52px;bottom:0;border-left:2px dashed #b7d3cd}
+.stepper.s5 li:not(:last-child) .sn::after{display:none}
+.stepper.s5 p{max-width:none}}
+#hasil[hidden]{display:none!important}
+#hasil:not([hidden])+#tentang{background:#fff}
+#hasil .hk{margin:0;padding:0 0 32px}
+#hasil .hkph{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;border:1px dashed #b7d3cd;color:var(--muted);font-size:14px}
+#hasil .hk img{display:block;width:100%;height:auto}
+#hasil figcaption{margin-top:12px;font-size:15px;line-height:1.7;color:var(--muted)}
+#lainnya .olist{display:flex;flex-direction:column}#lainnya .olist a:first-child{border-top:1px solid var(--line)}
+#lainnya .olist a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 4px;border-bottom:1px solid var(--line);font-size:17px;font-weight:600;color:var(--ink);text-decoration:none;transition:color .15s}
+#lainnya .olist a svg{flex:none;color:var(--teal);transition:transform .2s}
+#lainnya .olist a:hover{color:var(--teal-dark)}#lainnya .olist a:hover svg{transform:translateX(3px)}
+@media(max-width:760px){#lainnya .olist a{padding:20px 0}}
