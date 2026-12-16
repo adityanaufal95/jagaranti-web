@@ -740,3 +740,18 @@ div.sd{margin-top:16px}
 .gnote{margin:48px 0 0;padding-top:24px;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--muted);max-width:640px}
 .gnote b{color:var(--ink);font-weight:700}
 @media(max-width:760px){#masalah .whylist .why{padding:22px 0;gap:16px}#kerjakan .stk{position:static}.gnote{margin-top:36px}}
+/* v25 SEO: bagian repot, hook kartu, halaman layanan */
+#repot .rpgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:44px}
+#repot .rp{padding:32px 28px 8px 0;display:flex;flex-direction:column;align-items:flex-start}
+#repot .rp+.rp{padding-left:28px;border-left:1px solid var(--line)}
+#repot .rp:last-child{padding-right:0}
+#repot .rp h3{margin:0 0 14px;font-size:19px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
+#repot .rp p{margin:0 0 20px;font-size:15px;line-height:1.75;color:var(--muted)}
+#repot .rplink{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--teal-dark);text-decoration:none;padding-bottom:24px}
+#repot .rplink svg{transition:transform .2s}#repot .rplink:hover svg{transform:translateX(3px)}#repot .rplink:hover{color:var(--teal)}
+#repot .rpclose{margin:20px 0 0;padding-top:32px;border-top:1px solid var(--line);max-width:760px;font-size:20px;line-height:1.65;font-weight:500;color:var(--ink)}
+@media(max-width:1100px){#repot .rpgrid{grid-template-columns:repeat(2,minmax(0,1fr))}#repot .rp:nth-child(odd){padding-left:0;border-left:0}#repot .rp:nth-child(n+3){border-top:1px solid var(--line)}#repot .rp:nth-child(2n){padding-right:0}}
+@media(max-width:700px){#repot .rpgrid{grid-template-columns:1fr;margin-top:32px}#repot .rp,#repot .rp+.rp,#repot .rp:last-child{padding:26px 0 4px;border-left:0}#repot .rp+.rp{border-top:1px solid var(--line)}#repot .rpclose{font-size:18px}}
+.svc .svc-hook{margin:0 0 8px;font-weight:600;color:var(--ink)}
+.ctabtn .back{margin-top:6px;font-size:14px;color:var(--on-dark);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);align-self:flex-start;padding-bottom:2px}
+.ctabtn .back:hover{color:#fff;border-color:#fff}
